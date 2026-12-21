@@ -1,0 +1,10 @@
+[project]
+name = "detector-api"
+version = "1.0.0"
+description = "API FastAPI de détection de texte généré par IA (ai-detect) et de plagiat (Plagiarism.Free)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
